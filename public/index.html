@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fyndlådan – vad berättar fyndet om livet förr?</title>
+<meta name="description" content="Arkeologiska fynd från Norden 800–1500: vad är det, vilken tid är det från, och vad berättar det? Historia åk 4–6 i femton fynd.">
+<meta property="og:title" content="Fyndlådan – vad berättar fyndet om livet förr?">
+<meta property="og:description" content="Runstenar, silvermynt och koggar – historia åk 4–6 i tre nivåer.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://fyndladan.shipholm.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://fyndladan.shipholm.dev/">
+<meta name="skolappar:kotten" content="top-left">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-09">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--papper:#efe6d2;--text:#2f2a24;--accent:#6b4a2f;--mork:#4a3018;--ljus:#d9cbb0;--stjarna:#e8b53a;--fel:#b5533f;--kort:#fffdf7;}
+</style>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hud" id="hud">
+  <div class="hud-rad">
+    <span class="hud-niva" id="hudniva" role="status">Nivå 1</span>
+    <span class="hud-upg" id="hudupg" role="status">1/5</span>
+    <span class="hud-stjarnor" id="hudstjarnor" role="status">0 ★</span>
+    <button class="hud-knapp" id="ljudknapp" aria-label="Stäng av ljud">🔊</button>
+  </div>
+</header>
+
+<main id="spela" hidden>
+  <p class="fragrad" id="fragrad">Vad har arkeologerna hittat?</p>
+
+  <div class="scen" id="scen" role="img" aria-label="Bild till frågan"></div>
+
+  <div class="svar" id="svar" role="group" aria-label="Svarskort"></div>
+
+  <p class="forklaring" id="forklaring" role="status" hidden></p>
+
+  <div class="nastarad" id="nastarad">
+    <button class="nasta" id="nasta" hidden aria-label="Nästa fynd">Nästa</button>
+  </div>
+</main>
+
+<div id="startskarm" class="skarm">
+  <div class="start-lada">
+    <h1>Fyndlådan</h1>
+    <p class="underrubrik">Arkeologerna har grävt fram föremål från Norden. Titta noga: vad är det, vilken tid kommer det från – och vad kan det berätta om människorna som levde då?</p>
+    <button class="play" aria-label="Börja gräva">Börja</button>
+    <details class="vuxen">
+      <summary>För dig som är vuxen</summary>
+      <p>Fyndlådan tränar historisk källkritik i praktiken. Nivå 1: känna igen fyndet – runsten, arabiska silvermynt, kogg, kloster och våg med vikter. Nivå 2: placera fyndet i rätt tid – vikingatid 800–1050, tidig medeltid 1050–1300 eller sen medeltid 1300–1500. Nivå 3: läsa vad fyndet berättar om kristnande, kungamakt, handel och resor.</p>
+      <p><strong>Historia åk 4–6.</strong> Det som tränas är att använda arkeologiska fynd som historiska källor och att se hur Norden förändrades genom möten med omvärlden – inte att memorera årtal.</p>
+      <p class="lgr22">Kursplan, historia åk 4–6: ”Nordens kulturmöten med andra delar av världen genom vikingars resor och medeltidens handelssystem.”</p>
+      <p class="lgr22">Kursplan, historia åk 4–6: ”Statsbildning och kristendomens etablerande i Norden samt konsekvenser av dessa förändringar.”</p>
+      <p class="lgr22">Kursplan, historia åk 4–6: ”Vad historiska källor är, till exempel arkeologiska fynd, texter, muntliga berättelser och digitalt material, och hur de kan användas för att ge kunskaper om det förflutna.”</p>
+      <p>Alla bilder är ritade i kod. 15 fynd i tre nivåer. Ett fel kostar ingen stjärna; efter två fel pulserar rätt svar. Fakta är hämtade från Historiska museet och Skolverkets kursplan. Röst: OmniVoice · CC BY-NC. Inga uppgifter om barn sparas.</p>
+      <p class="version">Version 1 · uppdaterad 2026-12-09</p>
+    </details>
+  </div>
+</div>
+
+<div id="nivaklar" class="skarm" hidden>
+  <div class="start-lada">
+    <h2 id="niva-titel">Nivån är klar!</h2>
+    <p class="underrubrik" id="niva-stjarnor">5 fynd undersökta · 5 stjärnor</p>
+    <button class="play" id="niva-vidare">Nästa nivå</button>
+  </div>
+</div>
+
+<div id="slutskarm" class="skarm" hidden>
+  <div class="start-lada">
+    <h2>Alla nivåer är klara!</h2>
+    <p class="underrubrik" id="slut-rad">Du kan läsa ett fynd som en historia om livet förr.</p>
+    <p class="slutstjarnor" id="slut-stjarnor">★ 15 av 15</p>
+    <button class="play" id="spela-igen">Spela igen</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>
