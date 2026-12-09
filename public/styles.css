@@ -26,7 +26,9 @@ button { font-family: inherit; cursor: pointer; touch-action: manipulation; }
 
 /* ---------- spelplan ---------- */
 #spela {
-  height: calc(100dvh - 68px); display: flex; flex-direction: column;
+  overflow-y: auto; -webkit-overflow-scrolling: touch;
+  /* börjar under Kotten-hörnet (80 px), så det som rullar aldrig hamnar i det */
+  margin-top: 16px; height: calc(100dvh - 84px); display: flex; flex-direction: column;
   gap: 8px; padding: 0 12px 10px; min-height: 0;
 }
 .fragrad {
@@ -72,9 +74,11 @@ button { font-family: inherit; cursor: pointer; touch-action: manipulation; }
 /* ---------- skärmar ---------- */
 .skarm {
   position: fixed; inset: 0; z-index: 10; background: var(--papper);
-  display: flex; align-items: center; justify-content: center; padding: 24px; overflow-y: auto;
+  display: flex; align-items: center; justify-content: center; overflow: hidden;
+  /* överkanten fri för Kotten: det som rullar gör det i rutan under hörnet */
+  padding: calc(88px + env(safe-area-inset-top)) 24px 24px;
 }
-.start-lada { width: min(760px, 100%); text-align: center; }
+.start-lada { width: min(760px, 100%); max-height: 100%; overflow-y: auto; text-align: center; }
 h1 { font-size: clamp(34px, 6vw, 54px); margin: 0 0 10px; color: var(--mork); letter-spacing: -.01em; }
 h2 { font-size: clamp(26px, 4vw, 38px); margin: 0 0 10px; color: var(--mork); }
 .underrubrik { font-size: clamp(17px, 2vw, 20px); line-height: 1.4; margin: 0 0 22px; color: #4a443c; }
@@ -93,7 +97,8 @@ h2 { font-size: clamp(26px, 4vw, 38px); margin: 0 0 10px; color: var(--mork); }
   .kort { min-height: 76px; font-size: 16px; padding: 8px; }
   .fragrad { font-size: 18px; padding-left: calc(80px + env(safe-area-inset-left)); }
   .forklaring { min-height: 0; }
-  .scen { min-height: 70px; }
+  /* bilden får inte krympa till oläslig – hellre rullar spelvyn */
+  .scen { min-height: 150px; }
 }
 @media (max-height: 700px) and (min-width: 701px) {
   .kort { min-height: 66px; font-size: 16px; }

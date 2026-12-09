@@ -41,7 +41,7 @@ try {
 } catch (e) { fel.push("ljud/lines.js kan inte läsas: " + e.message); }
 const sagt = [];
 for (const n of D.NIVAER) sagt.push(n.intro);
-for (const u of D.UPPGIFTER) { sagt.push(u.fraga); sagt.push(D.RATT + " " + u.forklaring); }
+for (const u of D.UPPGIFTER) { sagt.push(u.fraga); sagt.push(D.RATT + " " + u.forklaring); sagt.push(u.forklaring); }
 sagt.push(D.FEL1, D.FEL2, D.NIVA_KLAR, D.ALLA_KLARA, D.SLUT_RAD);
 const utan = sagt.filter(t => !lines[t]);
 ok(utan.length === 0, "repliker utan mp3 (" + utan.length + "): " + utan.slice(0, 3).join(" | "));

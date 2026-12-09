@@ -4,7 +4,7 @@
 
 **Målgrupp:** historia åk 4–6 (9–11 år). Fungerar från åk 4; texten är kort och frågan läses upp.
 
-**Kärnmekanik (touch först):** ett fynd ritas i mitten, en fråga och tre kort. Ett tryck = ett svar. Rätt svar ger en stjärna (första försöket) och en förklaring som läses upp. Fel svar kostar inget; efter två fel pulserar rätt kort. "Nästa" får egen rad under korten.
+**Kärnmekanik (touch först):** ett fynd ritas i mitten, en fråga och tre kort. Ett tryck = ett svar. Rätt svar ger en stjärna (första försöket) och en förklaring som läses upp. Ett fel svar ger en ledtråd och barnet provar igen – stjärnan kommer bara när första svaret är rätt; efter två fel pulserar rätt kort och förklaringen visas och läses upp. "Nästa" får egen rad under korten.
 
 **Session:** 15 fynd i tre nivåer – Fyndet (vad är det?), Tiden (vilken period?) och Berättelsen (vad säger fyndet?). Cirka 4–6 minuter.
 

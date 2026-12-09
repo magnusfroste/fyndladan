@@ -46,12 +46,12 @@
     { niva: 2, ritning: "hjalm",
       fraga: "Vilken tid är hjälmen från?",
       alt: ["Vikingatid 800–1050", "Tidig medeltid 1050–1300", "Sen medeltid 1300–1500"], r: 0,
-      forklaring: "Hjälmen med skydd över näsan bars av en krigare. Den enda nästan hela vikingahjälmen hittades på gården Gjermundbu i Norge." },
+      forklaring: "Hjälmen med skydd runt ögonen bars av en krigare. Den enda nästan hela vikingahjälmen hittades på gården Gjermundbu i Norge." },
 
     { niva: 2, ritning: "kalk",
       fraga: "Vilken tid är kalken från?",
       alt: ["Vikingatid 800–1050", "Tidig medeltid 1050–1300", "Sen medeltid 1300–1500"], r: 1,
-      forklaring: "Kalken av silver användes vid mässan i kyrkan. Under 1100- och 1200-talen byggdes kyrkor av sten i nästan hela Norden." },
+      forklaring: "Kalken av förgyllt silver användes vid mässan i kyrkan. Under 1100- och 1200-talen byggdes kyrkor av sten i nästan hela Norden." },
 
     { niva: 2, ritning: "handskrift",
       fraga: "Vilken tid är lagboken från?",
@@ -72,7 +72,7 @@
     { niva: 3, ritning: "silver",
       fraga: "Vad berättar silvermynten?",
       alt: ["Att Norden handlade långt österut", "Att Norden låg i Romarriket", "Att mynten präglades i Norden"], r: 0,
-      forklaring: "Silvret kom från områden som i dag är Irak och Iran. Det visar att handelsvägar band Norden till Asien." },
+      forklaring: "Mynten präglades i den islamiska världen, bland annat i områden som i dag är Irak, Iran och Uzbekistan. De visar att handelsvägar band Norden till Asien." },
 
     { niva: 3, ritning: "mynt",
       fraga: "Vad berättar kungens mynt?",
@@ -82,7 +82,7 @@
     { niva: 3, ritning: "hansakontor",
       fraga: "Vad berättar husen vid hamnen?",
       alt: ["Att tyska köpmän styrde mycket av handeln", "Att Norden slutade handla", "Att alla i staden var bönder"], r: 0,
-      forklaring: "I Visby och Bergen hade Hansan egna kontor. Tyska köpmän förde varor mellan Östersjön och Västeuropa." },
+      forklaring: "Hansan hade ett eget kontor i Bergen, och i Visby bodde och handlade många tyska köpmän. De förde varor mellan Östersjön och Västeuropa." },
 
     { niva: 3, ritning: "pilgrim",
       fraga: "Vad berättar pilgrimsmärket?",

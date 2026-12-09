@@ -2,7 +2,7 @@
 """mp3.py – röstfiler till Fyndlådan. Röst: omni (Shipholm). Kör: python3 mp3.py"""
 import hashlib, json, os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
-sys.path.insert(0, "/opt/data/projects/skolappar-next/notkollen")
+sys.path.insert(0, "/opt/data/projects/skolappar-next/notkollen")  # eller PYTHONPATH till en shim
 from omni import speak
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -17,6 +17,7 @@ lines = [n["intro"] for n in D["NIVAER"]]
 for u in D["UPPGIFTER"]:
     lines.append(u["fraga"])
     lines.append(D["RATT"] + " " + u["forklaring"])
+    lines.append(u["forklaring"])  # läses efter FEL2 när rätt svar visas
 lines += [D["FEL1"], D["FEL2"], D["NIVA_KLAR"], D["ALLA_KLARA"], D["SLUT_RAD"]]
 lines = list(dict.fromkeys(lines))
 
